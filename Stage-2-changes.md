@@ -5,20 +5,20 @@
 
 * Model.kt
   * Adding serializable annotations to model data classes
+  * Adding a serializer implementation for photo list
 ```
 @Serializable
 ```
-  * Adding a serializer implementation for photo list
 ```
 val photoListSerializer: KSerializer<List<Photo>> = Photo::class.serializer().list
 ```
 
 * gradle.build
   * Applying `kotlinx-serialization` plugin to the build
+  * Adding needed dependency for multiplatform serialization
 ```
 apply plugin: 'kotlinx-serialization'
 ```
-  * Adding needed dependency for multiplatform serialization
 ```
 compile "org.jetbrains.kotlinx:kotlinx-serialization-runtime:$serialization_version"
 ```
@@ -47,6 +47,7 @@ val photoList = JSON.nonstrict.parse(photoListSerializer, returnable)
 
 * build.gradle
   * Adding needed serialization runtime
+
 ```
 apply plugin: 'kotlinx-serialization'
 ```
