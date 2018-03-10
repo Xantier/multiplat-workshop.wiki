@@ -74,4 +74,4 @@ compileKotlin {
 ## JS
 
 * gradle.build
-  * Remove everything apart from coroutines, expectedBy and platform plugin
+  * Remove everything apart from coroutines, serialization, expectedBy and platform plugin
