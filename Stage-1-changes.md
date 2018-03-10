@@ -111,12 +111,6 @@ actual class ApiClient {
         return "null"
     }
 }
-
-suspend fun <T> Promise<T>.await() = suspendCoroutine<T> { cont ->
-    then({ value -> cont.resume(value) },
-        { exception -> cont.resumeWithException(exception) }
-    )
-}
 ```
 
 * index.kt
