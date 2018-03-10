@@ -8,7 +8,6 @@
 ```
 @Serializable
 ```
-
   * Adding a serializer implementation for photo list
 ```
 val photoListSerializer: KSerializer<List<Photo>> = Photo::class.serializer().list
