@@ -16,7 +16,7 @@
 * ApiClient.kt
   * Modify ApiClient fetchPhotos to be a `suspend` fun
   * Modify okhttp to not block
-  * 
+  * `val response = client.newCall(request).await()`
 ```
 suspend fun Call.await(): Response {
     return suspendCoroutine { continuation ->
