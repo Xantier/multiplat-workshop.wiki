@@ -16,8 +16,8 @@ dependencies {
 * PhotoProvider.kt
 ```
 class PhotoProvider {
-    fun fetchPhotos(photoHandler: PhotoHandler) {
-        val client = photoHandler.getApiClient()
+    fun fetchPhotos(clientProvider: ApiClientProvider) {
+        val client = clientProvider.getApiClient()
         val photos = client.fetchPhotos()
         println(JSON.nonstrict.parse(photoListSerializer, photos))
     }
