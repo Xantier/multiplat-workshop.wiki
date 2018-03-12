@@ -19,7 +19,7 @@ class PhotoProvider {
     fun fetchPhotos(photoHandler: PhotoHandler) {
         val client = photoHandler.getApiClient()
         val photos = client.fetchPhotos()
-        return JSON.nonstrict.parse(photoListSerializer, photos)
+        println(SON.nonstrict.parse(photoListSerializer, photos))
     }
 }
 ```
